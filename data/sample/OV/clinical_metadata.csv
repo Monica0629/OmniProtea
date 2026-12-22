@@ -1,0 +1,37 @@
+sample_id,patient_id,sample_type,stage,batch
+OV_T01,OV_P01,Tumor,Stage III,Batch_2
+OV_T02,OV_P02,Tumor,Stage I,Batch_1
+OV_T03,OV_P03,Tumor,Stage II,Batch_2
+OV_T04,OV_P04,Tumor,Stage II,Batch_2
+OV_T05,OV_P05,Tumor,Stage III,Batch_2
+OV_T06,OV_P06,Tumor,Stage II,Batch_1
+OV_T07,OV_P07,Tumor,Stage II,Batch_2
+OV_T08,OV_P08,Tumor,Stage II,Batch_1
+OV_T09,OV_P09,Tumor,Stage II,Batch_1
+OV_T10,OV_P10,Tumor,Stage I,Batch_2
+OV_T11,OV_P11,Tumor,Stage I,Batch_1
+OV_T12,OV_P12,Tumor,Stage I,Batch_2
+OV_T13,OV_P13,Tumor,Stage I,Batch_2
+OV_T14,OV_P14,Tumor,Stage II,Batch_1
+OV_T15,OV_P15,Tumor,Stage I,Batch_1
+OV_T16,OV_P16,Tumor,Stage I,Batch_1
+OV_T17,OV_P17,Tumor,Stage II,Batch_2
+OV_T18,OV_P18,Tumor,Stage III,Batch_1
+OV_T19,OV_P19,Tumor,Stage III,Batch_2
+OV_T20,OV_P20,Tumor,Stage II,Batch_2
+OV_T21,OV_P21,Tumor,Stage II,Batch_2
+OV_T22,OV_P22,Tumor,Stage III,Batch_2
+OV_T23,OV_P23,Tumor,Stage II,Batch_1
+OV_T24,OV_P24,Tumor,Stage II,Batch_1
+OV_N01,OV_P01,Normal,Normal,Batch_1
+OV_N02,OV_P02,Normal,Normal,Batch_1
+OV_N03,OV_P03,Normal,Normal,Batch_1
+OV_N04,OV_P04,Normal,Normal,Batch_2
+OV_N05,OV_P05,Normal,Normal,Batch_1
+OV_N06,OV_P06,Normal,Normal,Batch_1
+OV_N07,OV_P07,Normal,Normal,Batch_2
+OV_N08,OV_P08,Normal,Normal,Batch_1
+OV_N09,OV_P09,Normal,Normal,Batch_2
+OV_N10,OV_P10,Normal,Normal,Batch_1
+OV_N11,OV_P11,Normal,Normal,Batch_2
+OV_N12,OV_P12,Normal,Normal,Batch_1

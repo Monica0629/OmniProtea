@@ -1,0 +1,10 @@
+{
+  "cohort": "OV",
+  "cancer_name": "Ovarian Serous Cystadenocarcinoma",
+  "source": "OmniProtea Synthetic Demo Generator (Non-Clinical)",
+  "version": "demo-v0.1",
+  "rna_platform": "Simulated log2 RNA-seq expression",
+  "proteomics_platform": "Simulated log2 TMT-MS relative protein abundance",
+  "citation": "Synthetic test data for software verification only.",
+  "is_synthetic_demo": true
+}

@@ -1,0 +1,37 @@
+sample_id,patient_id,sample_type,stage,batch
+BRCA_T01,BRCA_P01,Tumor,Stage I,Batch_2
+BRCA_T02,BRCA_P02,Tumor,Stage III,Batch_2
+BRCA_T03,BRCA_P03,Tumor,Stage II,Batch_1
+BRCA_T04,BRCA_P04,Tumor,Stage II,Batch_2
+BRCA_T05,BRCA_P05,Tumor,Stage II,Batch_2
+BRCA_T06,BRCA_P06,Tumor,Stage III,Batch_1
+BRCA_T07,BRCA_P07,Tumor,Stage I,Batch_1
+BRCA_T08,BRCA_P08,Tumor,Stage III,Batch_1
+BRCA_T09,BRCA_P09,Tumor,Stage I,Batch_1
+BRCA_T10,BRCA_P10,Tumor,Stage I,Batch_2
+BRCA_T11,BRCA_P11,Tumor,Stage II,Batch_2
+BRCA_T12,BRCA_P12,Tumor,Stage III,Batch_1
+BRCA_T13,BRCA_P13,Tumor,Stage III,Batch_2
+BRCA_T14,BRCA_P14,Tumor,Stage III,Batch_2
+BRCA_T15,BRCA_P15,Tumor,Stage III,Batch_1
+BRCA_T16,BRCA_P16,Tumor,Stage III,Batch_2
+BRCA_T17,BRCA_P17,Tumor,Stage II,Batch_1
+BRCA_T18,BRCA_P18,Tumor,Stage I,Batch_2
+BRCA_T19,BRCA_P19,Tumor,Stage III,Batch_2
+BRCA_T20,BRCA_P20,Tumor,Stage II,Batch_1
+BRCA_T21,BRCA_P21,Tumor,Stage II,Batch_1
+BRCA_T22,BRCA_P22,Tumor,Stage II,Batch_2
+BRCA_T23,BRCA_P23,Tumor,Stage I,Batch_1
+BRCA_T24,BRCA_P24,Tumor,Stage III,Batch_2
+BRCA_N01,BRCA_P01,Normal,Normal,Batch_2
+BRCA_N02,BRCA_P02,Normal,Normal,Batch_2
+BRCA_N03,BRCA_P03,Normal,Normal,Batch_2
+BRCA_N04,BRCA_P04,Normal,Normal,Batch_1
+BRCA_N05,BRCA_P05,Normal,Normal,Batch_1
+BRCA_N06,BRCA_P06,Normal,Normal,Batch_1
+BRCA_N07,BRCA_P07,Normal,Normal,Batch_1
+BRCA_N08,BRCA_P08,Normal,Normal,Batch_1
+BRCA_N09,BRCA_P09,Normal,Normal,Batch_2
+BRCA_N10,BRCA_P10,Normal,Normal,Batch_1
+BRCA_N11,BRCA_P11,Normal,Normal,Batch_2
+BRCA_N12,BRCA_P12,Normal,Normal,Batch_2
