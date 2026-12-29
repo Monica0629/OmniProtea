@@ -1,0 +1,24 @@
+name: OmniProtea CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test-and-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e ".[dev]"
+      - name: Run full test suite
+        run: pytest -v
+      - name: Run end-to-end production script (train + predict + retrain)
+        run: python run_all.py --skip-tests --demo --output-dir artifacts_ci

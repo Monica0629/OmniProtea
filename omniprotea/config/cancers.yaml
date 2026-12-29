@@ -1,0 +1,60 @@
+# OmniProtea central configuration (read by omniprotea/config.py).
+# Relative paths are resolved against the repository root (the parent of this config/ folder).
+project:
+  name: "OmniProtea"
+  random_seed: 42
+
+paths:
+  input_dir: "data/raw"
+  demo_input_dir: "data/sample"
+  output_dir: "artifacts_prod"
+  model_dir: "artifacts_prod/models"
+  pathway_gmt: "config/pathways.gmt"
+
+cohorts:
+  BRCA:
+    name: "Breast Invasive Carcinoma"
+    pdc_study_id: "PDC000120"
+  COAD:
+    name: "Colon Adenocarcinoma"
+    pdc_study_id: "PDC000116"
+  OV:
+    name: "Ovarian Serous Cystadenocarcinoma"
+    pdc_study_id: "PDC000110"
+
+preprocessing:
+  max_missing_fraction: 0.30
+  median_center_samples: true
+  correct_batch_effects: true   # per-batch shifts are estimated within sample_type, so tumour/normal differences are preserved
+
+differential:
+  fdr_threshold: 0.05
+  log2fc_threshold: 1.0
+  prefer_paired: true
+  min_paired_patients: 5
+  nonparametric: false
+
+integration:
+  correlation_scope: "tumor_only"   # "tumor_only" avoids group-difference inflation
+  min_samples_for_corr: 5
+  concordance_corr_threshold: 0.30
+
+ml:
+  min_samples_per_class: 8
+  n_cv_splits: 5
+  n_estimators: 200
+  max_depth: 6
+
+prioritization:
+  # Biological priority weights ONLY (must sum to 1.0).
+  # ML feature importance is reported separately as `ml_classifier_support` to prevent DE double-counting.
+  # `cross_cancer` is computed leave-one-out (other cohorts only) so a cohort's own concordance is not counted twice.
+  weights:
+    rna_de: 0.25
+    protein_de: 0.30
+    concordance: 0.30
+    cross_cancer: 0.15
+
+enrichment:
+  fdr_threshold: 0.10
+  min_gene_set_size: 3

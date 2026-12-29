@@ -1,18 +1,12 @@
-# Raw Datasets Directory
+# Real Cohort Input Format (`data/raw/<COHORT>/`)
 
-Place downloaded public cancer proteogenomics matrices here (this folder is gitignored to keep the repository lightweight).
+Place three CSV files inside each cohort folder (e.g., `data/raw/BRCA/`):
 
-## Expected File Layout per Cancer Cohort
+1. `rna_expression.csv`: rows = genes (index column `gene`), columns = `sample_id` (log2-transformed TPM/FPKM or normalized counts).
+2. `protein_abundance.csv`: rows = genes (index column `gene`), columns = `sample_id` (log2 TMT ratio or LFQ intensity from CPTAC/PDC or LinkedOmics).
+3. `clinical_metadata.csv`: required columns `sample_id`, `patient_id`, `sample_type` (`Tumor` or `Normal`); optional columns `batch`, `stage`, `subtype`.
 
-Create one subfolder per cancer code (e.g., `data/raw/BRCA/`, `data/raw/COAD/`, `data/raw/OV/`) containing:
-
-1. `rna_expression.csv` — Genes as rows (first column: `gene_symbol`), sample IDs as columns.
-2. `protein_abundance.csv` — Proteins/genes as rows (first column: `gene_symbol`), sample IDs as columns.
-3. `clinical_metadata.csv` — Columns: `sample_id`, `patient_id`, `sample_type` (`Tumor` or `Normal`), plus optional clinical columns (`stage`, `age`, `batch`).
-4. `provenance.json` (optional) — Source repository (CPTAC / PDC / TCGA / LinkedOmics), version, technology, and citation.
-
-## Recommended Public Sources
-
-- **CPTAC / Proteomic Data Commons (PDC):** https://pdc.cancer.gov/
-- **TCGA / GDC Data Portal:** https://portal.gdc.cancer.gov/
-- **LinkedOmics:** https://www.linkedomics.org/
+Run on real data:
+```bash
+python run_all.py --input-dir data/raw --output-dir artifacts_prod --cohorts BRCA COAD OV
+```

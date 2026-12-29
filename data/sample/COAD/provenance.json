@@ -1,10 +1,11 @@
 {
   "cohort": "COAD",
-  "cancer_name": "Colon Adenocarcinoma",
-  "source": "OmniProtea Synthetic Demo Generator (Non-Clinical)",
-  "version": "demo-v0.1",
-  "rna_platform": "Simulated log2 RNA-seq expression",
-  "proteomics_platform": "Simulated log2 TMT-MS relative protein abundance",
-  "citation": "Synthetic test data for software verification only.",
-  "is_synthetic_demo": true
+  "source": "synthetic_demo_paired",
+  "is_synthetic": true,
+  "n_patients": 24,
+  "n_samples": 48,
+  "n_genes": 245,
+  "seed": 143,
+  "generated_at_utc": "2026-12-23T14:18:13.840872+00:00",
+  "warning": "Synthetic demo data for pipeline verification only; not real patient biology."
 }

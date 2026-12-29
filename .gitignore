@@ -1,37 +1,16 @@
-# Python
+.venv/
+venv/
 __pycache__/
 *.py[cod]
-*$py.class
+.pytest_cache/
 *.egg-info/
 dist/
 build/
-.eggs/
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Testing & linting
-.pytest_cache/
-.coverage
-htmlcov/
-.mypy_cache/
-.ruff_cache/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# OS & Editors
 .DS_Store
-Thumbs.db
-*.swp
-
-# Large raw omics data & generated outputs (keep directory markers & sample demo data)
+data/processed/
+# Real input data stays local; only the folder README is tracked.
 data/raw/*
-!data/raw/.gitkeep
 !data/raw/README.md
-data/processed/*
-!data/processed/.gitkeep
-reports/*
-!reports/.gitkeep
+artifacts_prod/
+artifacts_ci/
+models_saved/
